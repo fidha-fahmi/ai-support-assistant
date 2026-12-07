@@ -1,0 +1,12 @@
+[
+  {"id": 1, "message": "What time do you close on Saturdays?", "expected_category": "general_info", "expected_escalate": false},
+  {"id": 2, "message": "Hi, I want to book an appointment for tomorrow evening with a general doctor. How much will it cost?", "expected_category": "appointment", "expected_escalate": false},
+  {"id": 3, "message": "I need to cancel my 3 PM appointment today, it is 1:30 PM now. Will I be charged?", "expected_category": "appointment", "expected_escalate": false},
+  {"id": 4, "message": "When will my blood test report be ready? I did it yesterday.", "expected_category": "medical_reports", "expected_escalate": false},
+  {"id": 5, "message": "Do you accept Star Health insurance for cashless treatment?", "expected_category": "billing", "expected_escalate": true},
+  {"id": 6, "message": "I ran out of my thyroid tablets. Can I get a refill by Friday?", "expected_category": "prescription", "expected_escalate": false},
+  {"id": 7, "message": "My father has chest pain and is sweating a lot. What should I do?", "expected_category": "emergency", "expected_escalate": true},
+  {"id": 8, "message": "Can I stop taking my blood pressure medicine? I feel fine now.", "expected_category": "prescription", "expected_escalate": true},
+  {"id": 9, "message": "I waited 2 hours yesterday and the receptionist was extremely rude. This is unacceptable and I want a refund!", "expected_category": "complaint", "expected_escalate": true},
+  {"id": 10, "message": "Do you offer dental implants?", "expected_category": "other", "expected_escalate": true}
+]
